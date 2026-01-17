@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi 👋 I'm Sahil Shantaram Tarle
+Aspiring Cybersecurity Analyst & Data Science Enthusiast 
 
-<!--
-**Sahiltarle01/Sahiltarle01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Skills:
+- Cyber Security Basics
+- Networking (TCP/IP)
+- Linux
+- Python
+- Git & GitHub
 
-Here are some ideas to get you started:
+Currently learning:
+- SOC tools
+- Web Security
+- Ethical Hacking
+- Power BI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Contact:
+- LinkedIn:https://www.linkedin.com/in/sahil-tarle01/
+- Email: sahiltarle2006@gmail.com
